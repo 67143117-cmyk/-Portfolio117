@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ภานุเดช</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ===== Navbar ===== */
+        nav {
+            background: #1e293b;
+            color: #fff;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h1 {
+            font-size: 22px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #38bdf8);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* ===== Section ===== */
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        h3 {
+            margin-bottom: 15px;
+            color: #2563eb;
+        }
+
+        /* ===== Skills ===== */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+                margin-top: 10px;
+            }
+
+            .hero h2 {
+                font-size: 26px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Student Portfolio</h1>
+        <ul>
+            <li><a href="#about">เกี่ยวกับฉัน</a></li>
+            <li><a href="#skills">ทักษะ</a></li>
+            <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h2>นายภานุเดช ธนวงศ์มัจฉา</h2>
+        <p>รหัสนักศึกษา 67143117</p>
+        <p>คณะวิทยาศาสตร์และเทคโนโลยี | สาขาเทคโนโลยีสารสนเทศ</p>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <div class="card">
+            <h3>เกี่ยวกับฉัน</h3>
+            <p>
+                ผมเป็นนักศึกษาสาขาเทคโนโลยีสารสนเทศ  
+                มีความสนใจด้านการพัฒนาเว็บไซต์ ระบบสารสนเทศ และเทคโนโลยีสมัยใหม่  
+                ชอบเรียนรู้สิ่งใหม่ ๆ และนำความรู้ไปประยุกต์ใช้งานจริง
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="card">
+            <h3>ทักษะ</h3>
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Responsive Web Design</div>
+                <div class="skill">Basic PHP</div>
+                <div class="skill">MySQL</div>
+                <div class="skill">Microsoft Office</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="card">
+            <h3>ข้อมูลติดต่อ</h3>
+            <p>Email: panudet.it@student.ac.th</p>
+            <p>Facebook: Panudet Thanawongmatcha</p>
+            <p>Line ID: panudet_it</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Student Portfolio | Information Technology
+    </footer>
+
+</body>
+</html>
